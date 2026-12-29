@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://platefulvacuumsealer.onrender.com/sitemap.xml
